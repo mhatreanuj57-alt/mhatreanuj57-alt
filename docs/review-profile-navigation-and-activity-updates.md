@@ -23,3 +23,9 @@ Its accessible name should identify the credential even when the external previe
 Compare the newest entry in assets/activity.json with the last successful refresh workflow run.
 
 Allow for UTC date boundaries. Investigate stale input separately from cached images.
+
+## Review generated changes
+
+After a local refresh inspect `git diff --stat -- assets README.md`.
+
+Separate expected activity updates from unexpected edits to navigation or hand-authored profile text.
