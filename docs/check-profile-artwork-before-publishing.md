@@ -11,3 +11,9 @@ Check the name and headline remain readable without horizontal scrolling.
 Pause assets/activity.gif on its first frame.
 
 A visitor with animation disabled should still see a meaningful image or an equivalent text summary.
+
+## Check the toolbox on dark backgrounds
+
+View assets/toolbox.svg against both white and charcoal backgrounds.
+
+Inspect thin strokes around each icon. Compare any disappearing outlines against the SVG fill settings.
