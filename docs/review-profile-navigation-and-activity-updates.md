@@ -17,3 +17,9 @@ Confirm the destination presents public material without depending on a private 
 Disable image loading for the preview and navigate to a certificate link by keyboard.
 
 Its accessible name should identify the credential even when the external preview fails.
+
+## Reconcile activity dates
+
+Compare the newest entry in assets/activity.json with the last successful refresh workflow run.
+
+Allow for UTC date boundaries. Investigate stale input separately from cached images.
