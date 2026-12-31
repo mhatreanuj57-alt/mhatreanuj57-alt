@@ -17,3 +17,9 @@ A visitor with animation disabled should still see a meaningful image or an equi
 View assets/toolbox.svg against both white and charcoal backgrounds.
 
 Inspect thin strokes around each icon. Compare any disappearing outlines against the SVG fill settings.
+
+## Compare learning layouts
+
+Open assets/learning.svg beside assets/learning-mobile.svg.
+
+Verify both versions describe the same learning goals and preserve their reading order.
