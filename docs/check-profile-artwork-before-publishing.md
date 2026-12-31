@@ -23,3 +23,9 @@ Inspect thin strokes around each icon. Compare any disappearing outlines against
 Open assets/learning.svg beside assets/learning-mobile.svg.
 
 Verify both versions describe the same learning goals and preserve their reading order.
+
+## Check raster sharpness
+
+Compare assets/github-glance.png at its native size with its rendered profile width.
+
+If small labels blur only when embedded, check scaling before regenerating the image.
