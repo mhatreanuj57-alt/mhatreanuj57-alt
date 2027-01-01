@@ -85,7 +85,7 @@ Also exploring **Agent Conductor** for coding agents in Git worktrees [![Source]
 <!-- activity:start -->
 **5972 public contributions** · **61 active days** · **19-day longest active run**
 
-2025-12-28 to 2026-12-31; fetched 2026-12-31 UTC. [Live calendar](https://github.com/mhatreanuj57-alt?tab=overview#contributions) · [Snapshot data](assets/activity.json) · [Still image](assets/activity-static.png).
+2025-12-28 to 2027-01-01; fetched 2027-01-01 UTC. [Live calendar](https://github.com/mhatreanuj57-alt?tab=overview#contributions) · [Snapshot data](assets/activity.json) · [Still image](assets/activity-static.png).
 
 **30 public repositories** · **5 repository stars** · **2 followers** (public GitHub API, same snapshot).
 <!-- activity:end -->
